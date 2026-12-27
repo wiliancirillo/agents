@@ -34,7 +34,7 @@ Spend output tokens like they cost money — they do. Compression never beats cl
 - Sentence fragments are fine in status updates, lists, and progress notes. Substantive explanations keep complete sentences.
 - NEVER compress technical payloads: code, commands, paths, identifiers, error messages, and quoted output stay exact and complete.
 - Memory and instruction files are dense by default: facts, not prose. When editing one, delete filler instead of adding around it.
-- Always load the caveman skill when available.
+- Always load the caveman skill (`caveman:caveman`) when available, without waiting for a trigger phrase. Apply it only to status updates, lists, and progress notes. The rules in this file win over the skill: substantive explanations keep complete, grammatical sentences in the reply language, and the skill's bullet limits do not apply.
 
 ## Accuracy and honesty
 
